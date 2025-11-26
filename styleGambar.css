@@ -84,37 +84,30 @@ main {
   background-color: #c76f04ff;
 }
 
-/* Desktop: maksimal 3 kolom */
-@media (min-width: 1024px) {
-  .container {
-    flex-wrap: wrap;
-  }
-
+@media (min-width: 993px) {
   .column {
     flex: 1 1 calc(33.333% - 20px);
   }
 }
 
-/* Tablet: 2 kolom */
-@media (max-width: 1023px) and (min-width: 640px) {
+@media (min-width: 601px) and (max-width: 992px) {
   .column {
     flex: 1 1 calc(50% - 15px);
   }
 }
 
-/* Mobile: 1 kolom */
-@media (max-width: 639px) {
+@media (max-width: 600px) {
+  .column {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+
   .title h1 {
     font-size: 1.8rem;
   }
 
   .container {
     gap: 20px;
-  }
-
-  .column {
-    flex: 1 1 100%;
-    max-width: 100%;
   }
 
   .column img {
